@@ -91,7 +91,7 @@
                 "open_issues": 256,
                 "owner": "jlevy",
                 "repo": "the-art-of-command-line",
-                "stars": 162847,
+                "stars": 162846,
                 "topics": [
                   "bash",
                   "documentation",
@@ -736,11 +736,11 @@
                 "id": 100060912,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-27T03:04:38Z",
+                "last_commit": "2026-11-28T03:04:04Z",
                 "open_issues": 1799,
                 "owner": "microsoft",
                 "repo": "terminal",
-                "stars": 105533,
+                "stars": 105547,
                 "topics": [
                   "cmd",
                   "command-line",
@@ -773,7 +773,7 @@
                 "open_issues": 346,
                 "owner": "alacritty",
                 "repo": "alacritty",
-                "stars": 66335,
+                "stars": 66349,
                 "topics": [
                   "bsd",
                   "gpu",
@@ -873,7 +873,7 @@
                 "open_issues": 135,
                 "owner": "sedwards2009",
                 "repo": "extraterm",
-                "stars": 2836,
+                "stars": 2837,
                 "topics": [
                   "javascript",
                   "ssh-client",
@@ -974,7 +974,7 @@
                 "open_issues": 18,
                 "owner": "owu",
                 "repo": "wsl-dashboard",
-                "stars": 4166,
+                "stars": 4171,
                 "topics": [
                   "auto-start",
                   "dashboard",
@@ -1004,11 +1004,11 @@
                 "id": 407645904,
                 "language": "Dart",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T04:05:55Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-27T20:52:18Z",
+                "open_issues": 1,
                 "owner": "bostrot",
                 "repo": "wslmanager",
-                "stars": 4075,
+                "stars": 4076,
                 "topics": [
                   "ai",
                   "developer-tools",
@@ -1044,10 +1044,10 @@
                 "language": "TypeScript",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T09:32:27Z",
-                "open_issues": 21,
+                "open_issues": 22,
                 "owner": "octasoft-ltd",
                 "repo": "wsl-ui",
-                "stars": 458,
+                "stars": 459,
                 "topics": [
                   "desktop-app",
                   "react",
@@ -1137,7 +1137,7 @@
                 "open_issues": 1,
                 "owner": "sakai135",
                 "repo": "wsl-vpnkit",
-                "stars": 2983,
+                "stars": 2981,
                 "topics": [
                   "vpn",
                   "vpnkit",
@@ -1245,7 +1245,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "is-wsl",
-                "stars": 199,
+                "stars": 200,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:15:58.214Z"
@@ -1387,7 +1387,7 @@
                 "open_issues": 0,
                 "owner": "Konfekt",
                 "repo": "win-bash-xclip-xsel",
-                "stars": 73,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:15:58.214Z"
@@ -1449,8 +1449,8 @@
                 "id": 1318161943,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T15:22:22Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-28T14:47:33Z",
+                "open_issues": 3,
                 "owner": "slidict",
                 "repo": "wip",
                 "stars": 41,
@@ -1480,7 +1480,7 @@
                 "open_issues": 0,
                 "owner": "Konfekt",
                 "repo": "vim-wsl-copy-paste",
-                "stars": 22,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:15:58.214Z"
@@ -1732,7 +1732,7 @@
                 "id": 1454035748,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-26T22:37:10Z",
+                "last_commit": "2026-11-27T21:37:13Z",
                 "open_issues": 0,
                 "owner": "johnright",
                 "repo": "nvright",
@@ -1773,7 +1773,7 @@
                 "open_issues": 449,
                 "owner": "files-community",
                 "repo": "Files",
-                "stars": 46847,
+                "stars": 46856,
                 "topics": [
                   "alternatives",
                   "csharp",
@@ -1918,7 +1918,7 @@
                 "open_issues": 15,
                 "owner": "redcode-labs",
                 "repo": "easyWSL",
-                "stars": 575,
+                "stars": 576,
                 "topics": [
                   "custom-wsl-distro",
                   "docker",
@@ -2240,10 +2240,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-27T05:24:09Z",
-            "open_issues": 983,
+            "open_issues": 987,
             "owner": "microsoft",
             "repo": "WSL",
-            "stars": 34486,
+            "stars": 34487,
             "topics": []
           },
           "first_seen": "2026-08-28T20:15:58.214Z"
@@ -2264,7 +2264,7 @@
             "open_issues": 0,
             "owner": "ehmicky",
             "repo": "cross-platform-node-guide",
-            "stars": 1420,
+            "stars": 1419,
             "topics": [
               "api",
               "cli",
@@ -2342,7 +2342,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38034,
+            "stars": 38035,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2405,7 +2405,7 @@
             "open_issues": 12,
             "owner": "awesome-lists",
             "repo": "awesome-bash",
-            "stars": 10227,
+            "stars": 10226,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2521,7 +2521,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:18:24.649Z",
+    "last_updated": "2026-11-28T17:01:11.697Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list dedicated to Windows Subsystem for Linux",
@@ -2533,7 +2533,7 @@
       "open_issues": 18,
       "owner": "sirredbeard",
       "repo": "awesome-wsl",
-      "stars": 6625,
+      "stars": 6624,
       "topics": [
         "awesome",
         "awesome-list",

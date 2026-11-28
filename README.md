@@ -133,7 +133,7 @@ On September 21<sup>st</sup> 2022, Microsoft announced<sup><strong>\[1]</strong>
 
 #### The WSL Shell
 
-* [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,847 | 🐛 256 | 📅 2024-06-25 - Master the command line in one page. ![github project][githublogo]
+* [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) ⭐ 162,846 | 🐛 256 | 📅 2024-06-25 - Master the command line in one page. ![github project][githublogo]
 * [Awesome Command Line Apps](https://github.com/herrbischoff/awesome-command-line-apps) ⚠️ Archived [![Awesome][awesomelogo]](https://awesome.re) ![github project][githublogo]
 * [Everything You Can Do With Windows 10’s New Bash Shell](https://www.howtogeek.com/265900/everything-you-can-do-with-windows-10s-new-bash-shell/)
 * [The Unix Workbench](http://seankross.com/the-unix-workbench/) - A book for anyone to get started with Unix/Linux environments.
@@ -152,7 +152,7 @@ Every developer has a unique workflow. Windows and WSL enable developers to care
 * [Setting up my WSL Environment - Azure CLI, Docker and .NET](http://tattoocoder.com/setting-up-my-wsl-environment-azure-cli-docker-and-net/)
 * [Badass Terminal](https://jessicadeen.com/badass-terminal-wsl-macos-and-ubuntu-dotfiles-update/)
 
-To learn more about programming generally, visit [curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md) ⭐ 3,251 | 🐛 31 | 📅 2026-02-05.
+To learn more about programming generally, visit [curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources/blob/master/resources.md) ⭐ 3,250 | 🐛 31 | 📅 2026-02-05.
 
 Microsoft makes [free development tools](https://code.visualstudio.com) available, publishes programming guides through [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ff381399\(v=vs.85\).aspx), and offers courses through [edX](https://www.edx.org/school/microsoft) and [Microsoft Virtual Academy](https://mva.microsoft.com).
 
@@ -171,7 +171,7 @@ WSL allows for CUDA usage in the Linux environment for machine learning, intense
 * [CUDA drivers and toolkit](https://developer.nvidia.com/cuda-toolkit) are required to be installed on Windows. 11.7 is recommended.
 * [Section 3](https://docs.nvidia.com/cuda/wsl-user-guide/index.html) will instruct how to install the CUDA requirements inside WSL. **Do not install a driver inside WSL.** The Windows driver will be used through the 5.10 kernel.
 
-You can test the install after following the above steps through PyTorch (`torch.cuda.is_available()`) or similar tools. Another option is using the [NVIDIA CUDA Samples](https://github.com/NVIDIA/cuda-samples) ⭐ 9,809 | 🐛 143 | 🌐 C++ | 📅 2026-11-04.
+You can test the install after following the above steps through PyTorch (`torch.cuda.is_available()`) or similar tools. Another option is using the [NVIDIA CUDA Samples](https://github.com/NVIDIA/cuda-samples) ⭐ 9,810 | 🐛 143 | 🌐 C++ | 📅 2026-11-04.
 
 #### Other WSL Uses
 
@@ -308,12 +308,12 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 
 #### Terminals
 
-* [Windows Terminal](https://github.com/microsoft/terminal) ⭐ 105,533 | 🐛 1,799 | 🌐 C++ | 📅 2026-11-27 - The new open-source Windows Terminal. ![github\_project][githublogo]
-* [Alacritty](https://github.com/alacritty/alacritty) ⭐ 66,335 | 🐛 346 | 🌐 Rust | 📅 2026-11-18 - A terminal emulator with focus on performance and simplicity.
+* [Windows Terminal](https://github.com/microsoft/terminal) ⭐ 105,547 | 🐛 1,799 | 🌐 C++ | 📅 2026-11-28 - The new open-source Windows Terminal. ![github\_project][githublogo]
+* [Alacritty](https://github.com/alacritty/alacritty) ⭐ 66,349 | 🐛 346 | 🌐 Rust | 📅 2026-11-18 - A terminal emulator with focus on performance and simplicity.
 * [Fluent Terminal](https://github.com/felixse/FluentTerminal) ⭐ 9,600 | 🐛 240 | 🌐 C# | 📅 2026-10-23 - A Terminal Emulator based on UWP and web technologies.
 * [wsltty](https://github.com/mintty/wsltty) ⭐ 3,196 | 🐛 28 | 🌐 C | 📅 2025-09-02 - Mintty as a terminal for WSL. ![github project][githublogo]
 * [wsl-terminal](https://github.com/goreliu/wsl-terminal) ⭐ 3,125 | 🐛 29 | 🌐 Shell | 📅 2020-09-11 - A terminal emulator for WSL, based on mintty, fatty and wslbridge. ![github project][githublogo]
-* [extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,836 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - Open source project to build a terminal emulator and expand it with new features to support modern workflows. ![github project][githublogo]
+* [extraterm](https://github.com/sedwards2009/extraterm) ⭐ 2,837 | 🐛 135 | 🌐 TypeScript | 📅 2026-06-05 - Open source project to build a terminal emulator and expand it with new features to support modern workflows. ![github project][githublogo]
 * [KKTerm](https://github.com/ryantsai/KKTerm) ⭐ 514 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - A Windows-first, local-first terminal for managing connections, sessions, and workspaces.
 * [Tabby](https://tabby.sh/) - A terminal for a more modern age. ![github project][githublogo]
 * [ConEmu](https://conemu.github.io) - ConEmu aims to be handy, comprehensive, fast and reliable terminal where you may host any console application for the Windows command line, PowerShell, or WSL.
@@ -326,31 +326,31 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 #### For Managing WSL Installations
 
 * [LxRunOffline](https://github.com/DDoSolitary/LxRunOffline) ⭐ 4,261 | 🐛 22 | 🌐 C++ | 📅 2022-02-02 - A full-featured utility for managing WSL. ![github project][githublogo]
-* [WSL Dashboard](https://github.com/owu/wsl-dashboard) ⭐ 4,166 | 🐛 18 | 🌐 Rust | 📅 2026-11-01 - A modern, lightweight GUI dashboard for managing WSL distributions. ![github project][githublogo]
-* [WSL Manager](https://github.com/bostrot/wsl2-distro-manager) ⭐ 4,075 | 🐛 3 | 🌐 Dart | 📅 2026-11-27 - Free, open-source GUI for WSL: install distros from a catalogue or any Docker image, copy, move, back up and compact them, edit `.wslconfig`, mount disks, manage a remote host's WSL over SSH; optional AI assistant and MCP server. Also manages native Linux VMs on macOS. ![github project][githublogo]
-* [WSL UI](https://github.com/octasoft-ltd/wsl-ui) ⭐ 458 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-23 - A lightweight desktop application for managing WSL distributions built with Tauri. ![github project][githublogo]
+* [WSL Dashboard](https://github.com/owu/wsl-dashboard) ⭐ 4,171 | 🐛 18 | 🌐 Rust | 📅 2026-11-01 - A modern, lightweight GUI dashboard for managing WSL distributions. ![github project][githublogo]
+* [WSL Manager](https://github.com/bostrot/wsl2-distro-manager) ⭐ 4,076 | 🐛 1 | 🌐 Dart | 📅 2026-11-27 - Free, open-source GUI for WSL: install distros from a catalogue or any Docker image, copy, move, back up and compact them, edit `.wslconfig`, mount disks, manage a remote host's WSL over SSH; optional AI assistant and MCP server. Also manages native Linux VMs on macOS. ![github project][githublogo]
+* [WSL UI](https://github.com/octasoft-ltd/wsl-ui) ⭐ 459 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-23 - A lightweight desktop application for managing WSL distributions built with Tauri. ![github project][githublogo]
 * [WSL GUI Tool](https://github.com/emeric-martineau/wsl-gui-tool) ⭐ 109 | 🐛 1 | 🌐 Pascal | 📅 2023-02-05 - A graphical tool to manage (run, stop, import, export...) WSL. ![github project][githublogo]
 * [Ansible-WSL](https://github.com/Wintus/Ansible-WSL) ⭐ 74 | 🐛 1 | 📅 2021-06-06 - Provision WSL using Ansible. ![github project][githublogo]
 * [Raft WSL](https://www.microsoft.com/store/apps/9MSMJQD017X7) - Raft is a Windows Subsystem for Linux (WSL) distribution manager in native C#/XAML. 💰
 
 #### WSL Utilities
 
-* [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit) ⭐ 2,983 | 🐛 1 | 🌐 Shell | 📅 2026-11-21 - Script providing network connectivity to WSL 2 when blocked by VPN. ![github project][githublogo]
+* [wsl-vpnkit](https://github.com/sakai135/wsl-vpnkit) ⭐ 2,981 | 🐛 1 | 🌐 Shell | 📅 2026-11-21 - Script providing network connectivity to WSL 2 when blocked by VPN. ![github project][githublogo]
 * [WSL-Hello-sudo](https://github.com/nullpo-head/WSL-Hello-sudo) ⭐ 1,317 | 🐛 33 | 🌐 Rust | 📅 2023-05-21 - Use Windows Hello as your credential for `sudo`. ![github project][githublogo]
 * [wslgit](https://github.com/andy-5/wslgit) ⭐ 1,252 | 🐛 28 | 🌐 Rust | 📅 2026-05-21 - Use git installed on WSL from Visual Studio Code on Windows. ![github project][githublogo]
 * [wsl-open](https://github.com/4U6U57/wsl-open) ⭐ 554 | 🐛 8 | 🌐 Shell | 📅 2022-05-26 - Open files with xdg-open in WSL from Windows applications. ![github project][githublogo]
-* [is-wsl for Node](https://github.com/sindresorhus/is-wsl) ⭐ 199 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Check if the current process is running inside Windows Subsystem for Linux, useful for scripting. ![github project][githublogo]
+* [is-wsl for Node](https://github.com/sindresorhus/is-wsl) ⭐ 200 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18 - Check if the current process is running inside Windows Subsystem for Linux, useful for scripting. ![github project][githublogo]
 * [xdg-open-wsl](https://github.com/cpbotha/xdg-open-wsl) ⭐ 170 | 🐛 6 | 🌐 Python | 📅 2023-10-10 - xdg-open replacement for WSL that opens files and links using Windows applications. ![github project][githublogo]
 * [wsl-proxy](https://github.com/watzon/wsl-proxy) ⭐ 140 | 🐛 4 | 🌐 Batchfile | 📅 2022-01-24 - A collection of 'proxy' batch files that can be used to route requests to the WSL version of a command. ![github project][githublogo]
 * [wslpath](https://github.com/laurent22/wslpath) ⭐ 121 | 🐛 6 | 🌐 PHP | 📅 2018-04-27 - Easily convert Windows to WSL path names and vice-versa. ![github project][githublogo]
 * [OpenInWSL](https://github.com/Opticos/OpenInWSL-Source) ⭐ 111 | 🐛 12 | 🌐 Python | 📅 2024-07-27 - Easily Make WSL Linux Apps Windows File Handlers. ![github project][githublogo]
 * [pinentry-wsl-ps1](https://github.com/diablodale/pinentry-wsl-ps1) ⭐ 108 | 🐛 10 | 🌐 Shell | 📅 2023-03-10 - Store passwords for gpg-agent in Windows Credential Manager ![github project][githublogo]
-* [xclip-xsel-WSL](https://github.com/Konfekt/xclip-xsel-WSL) ⭐ 73 | 🐛 0 | 🌐 Shell | 📅 2022-11-02 -  Make `xclip` and `xsel` in `WSL` read and write on the Windows instead of the Linux clipboard.
+* [xclip-xsel-WSL](https://github.com/Konfekt/xclip-xsel-WSL) ⭐ 72 | 🐛 0 | 🌐 Shell | 📅 2022-11-02 -  Make `xclip` and `xsel` in `WSL` read and write on the Windows instead of the Linux clipboard.
   . ![github project][githublogo]
 * [wslexec](https://github.com/int128/wslexec) ⚠️ Archived - Execute Linux executables as .exe files on Windows. ![github project][githublogo]
 * [wsl-gui-bins](https://github.com/Konfekt/wsl-gui-bins) ⭐ 43 | 🐛 0 | 🌐 Shell | 📅 2022-05-20 -  Start common GUI applications under WSL as under Linux. ![github project][githublogo]
-* [wip](https://github.com/slidict/wip) ⭐ 41 | 🐛 2 | 🌐 C# | 📅 2026-11-27 - A native CLI that brings dip-like development workflows to Microsoft WSL Containers (WSLC).
-* [vim-wsl-copy-paste](https://github.com/Konfekt/vim-wsl-copy-paste) ⭐ 22 | 🐛 0 | 🌐 Vim script | 📅 2021-12-15 -  Adds mappings in Vim to write and read on the Windows clipboard.
+* [wip](https://github.com/slidict/wip) ⭐ 41 | 🐛 3 | 🌐 C# | 📅 2026-11-28 - A native CLI that brings dip-like development workflows to Microsoft WSL Containers (WSLC).
+* [vim-wsl-copy-paste](https://github.com/Konfekt/vim-wsl-copy-paste) ⭐ 21 | 🐛 0 | 🌐 Vim script | 📅 2021-12-15 -  Adds mappings in Vim to write and read on the Windows clipboard.
   . ![github project][githublogo]
 * [community.wsl.sdk](https://github.com/Gitii/community.wsl.sdk) ⭐ 17 | 🐛 0 | 🌐 C# | 📅 2024-08-17 - SDK for Windows Subsystem for Linux for .NET 5, 6 and Standard 2.1 ![github project][githublogo]
 * [Porthole](https://github.com/celloza/porthole) ⭐ 17 | 🐛 5 | 🌐 C# | 📅 2026-08-09 - A native Windows desktop dashboard for WSL Containers with tray-hosted backend operations. ![github project][githublogo]
@@ -365,18 +365,18 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 #### WSL-Specific Development Tools
 
 * [claude-code-wsl2-setup](https://github.com/congmnguyen/claude-code-wsl2-setup) ⭐ 56 | 🐛 0 | 🌐 Python | 📅 2026-11-19 - Claude Code setup for WSL2 + Windows Terminal: Codex delegation, screenshot paste as WSL paths, Windows notifications, LSP wiring, statusline, and safety/context hygiene hooks. ![github project][githublogo]
-* [nvright](https://github.com/johnright/nvright) ⭐ 3 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 - A low-latency Neovim GUI for Windows that runs `nvim` inside a WSL distro. Windows clipboard and drag and drop, and a new window in any installed distro. ![github project][githublogo]
+* [nvright](https://github.com/johnright/nvright) ⭐ 3 | 🐛 0 | 🌐 Rust | 📅 2026-11-27 - A low-latency Neovim GUI for Windows that runs `nvim` inside a WSL distro. Windows clipboard and drag and drop, and a new window in any installed distro. ![github project][githublogo]
 * [ghc](https://launchpad.net/~hvr/+archive/ubuntu/ghc-wsl) - A version of the Glasgow Haskell Compiler built and optimized for WSL and hosted in a PPA for Debian and Ubuntu-based WSL distros.
 * [kosa8](https://kosa8.com) - Commercial sandboxes for AI coding agents. On Windows 11 x86-64, `kosa8 wsl setup` installs its Linux engine into an Ubuntu WSL2 distribution and connects the Windows CLI to it, so agents run in sealed sandboxes that can be snapshotted and forked (preview).
 
 #### Miscellaneous Tools
 
-* [Files](https://github.com/files-community/Files) ⭐ 46,847 | 🐛 449 | 🌐 C# | 📅 2026-11-26 - A modern file explorer that supports WSL filesystem. ![github project][githublogo]
+* [Files](https://github.com/files-community/Files) ⭐ 46,856 | 🐛 449 | 🌐 C# | 📅 2026-11-26 - A modern file explorer that supports WSL filesystem. ![github project][githublogo]
 * [WSL-DistroLauncher](https://github.com/Microsoft/WSL-DistroLauncher) ⚠️ Archived - Reference launcher app for developing your own WSL distribution Microsoft Store package. ![github project][githublogo]
 * [cmd-colors-solarized](https://github.com/neilpa/cmd-colors-solarized) ⭐ 1,110 | 🐛 11 | 🌐 PowerShell | 📅 2021-09-29 - This is a solarized color scheme for the Windows command prompt that works in WSL.
 * [BootShellCredentialProvider](https://github.com/NathanCastle/BootShellCredentialProvider) ⭐ 788 | 🐛 7 | 🌐 C++ | 📅 2021-01-12 - BSCP lets you boot Windows directly into a Linux desktop experience such as xfce4 using Windows native login and a combination of Xming & WSL upon login. ![github project][githublogo]
 * [WinCryptSSHAgent](https://github.com/buptczq/WinCryptSSHAgent) ⭐ 593 | 🐛 41 | 🌐 Go | 📅 2024-06-06 - Using a Yubikey for SSH Authentication on Windows Seamlessly.  Supports WSL and WSL2.
-* [easyWSL](https://github.com/redcode-labs/easyWSL) ⭐ 575 | 🐛 15 | 🌐 C# | 📅 2024-11-17 - Use any Docker image as a WSL distro. ![github project][githublogo]
+* [easyWSL](https://github.com/redcode-labs/easyWSL) ⭐ 576 | 🐛 15 | 🌐 C# | 📅 2024-11-17 - Use any Docker image as a WSL distro. ![github project][githublogo]
 * [wsl2-ssh-pageant](https://github.com/BlackReloaded/wsl2-ssh-pageant) ⚠️ Archived - A bridge between Windows Pageant and WSL2.
 * [wslbridge](https://github.com/rprichard/wslbridge) ⭐ 350 | 🐛 31 | 🌐 C++ | 📅 2020-09-16 - wslbridge is a Cygwin program that allows connecting to the WSL command-line environment over TCP sockets, as with ssh, but without the overhead of configuring an SSH server. ![github project][githublogo]
 * [wsl-dotfiles](https://github.com/Xyene/wsl-dotfiles) ⭐ 271 | 🐛 0 | 🌐 Shell | 📅 2020-02-12 - Configuration files and scripts for creating an i3-based environment inside WSL. ![github project][githublogo]
@@ -397,8 +397,8 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 
 ## Additional Resources
 
-* [WSL on GitHub](https://github.com/Microsoft/WSL) ⭐ 34,486 | 🐛 983 | 🌐 C++ | 📅 2026-11-27 - For reporting issues with WSL. ![github project][githublogo]
-* [Portable Node.js guide](https://github.com/ehmicky/portable-node-guide) ⭐ 1,420 | 🐛 0 | 🌐 JavaScript | 📅 2025-05-25 - Practical guide on how to write portable/cross-platform Node.js code.
+* [WSL on GitHub](https://github.com/Microsoft/WSL) ⭐ 34,487 | 🐛 987 | 🌐 C++ | 📅 2026-11-27 - For reporting issues with WSL. ![github project][githublogo]
+* [Portable Node.js guide](https://github.com/ehmicky/portable-node-guide) ⭐ 1,419 | 🐛 0 | 🌐 JavaScript | 📅 2025-05-25 - Practical guide on how to write portable/cross-platform Node.js code.
 * [WSL-Programs](https://github.com/ethanhs/WSL-Programs) ⚠️ Archived - A community powered list of programs that work on the Windows Subsystem for Linux. ![github project][githublogo]
 * Microsoft [WSL Official Documentation](https://docs.microsoft.com/en-us/windows/wsl/)
 * Microsoft [WSL Blog](https://blogs.msdn.microsoft.com/wsl)
@@ -422,9 +422,9 @@ An X server running on Windows is required for running Linux GUI apps on Windows
 
 ## More Awesome
 
-* [Awesome Shell](https://github.com/alebcay/awesome-shell) ⭐ 38,034 | 🐛 197 | 📅 2025-08-28
+* [Awesome Shell](https://github.com/alebcay/awesome-shell) ⭐ 38,035 | 🐛 197 | 📅 2025-08-28
 * [Awesome VSCode](https://github.com/viatsko/awesome-vscode) ⭐ 29,276 | 🐛 95 | 🌐 JavaScript | 📅 2026-06-21
-* [Awesome Bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,227 | 🐛 12 | 🌐 Shell | 📅 2026-11-26
+* [Awesome Bash](https://github.com/awesome-lists/awesome-bash) ⭐ 10,226 | 🐛 12 | 🌐 Shell | 📅 2026-11-26
 * [Awesome Powershell](https://github.com/janikvonrotz/awesome-powershell) ⚠️ Archived
 * [Awesome Linux](https://github.com/aleksandar-todorovic/awesome-linux) ⚠️ Archived
 * [Awesome UNIX](https://github.com/sirredbeard/Awesome-UNIX) ⭐ 1,793 | 🐛 4 | 📅 2026-07-29
@@ -471,4 +471,4 @@ This document is licensed under [CC BY-SA 4.0 license](https://creativecommons.o
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
