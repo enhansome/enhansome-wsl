@@ -91,7 +91,7 @@
                 "open_issues": 258,
                 "owner": "jlevy",
                 "repo": "the-art-of-command-line",
-                "stars": 162881,
+                "stars": 162888,
                 "topics": [
                   "bash",
                   "documentation",
@@ -119,7 +119,7 @@
                 "open_issues": 0,
                 "owner": "herrbischoff",
                 "repo": "awesome-command-line-apps",
-                "stars": 4241,
+                "stars": 4242,
                 "topics": [
                   "apps",
                   "awesome",
@@ -736,11 +736,11 @@
                 "id": 100060912,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-02T02:21:36Z",
-                "open_issues": 1795,
+                "last_commit": "2026-12-03T04:09:42Z",
+                "open_issues": 1796,
                 "owner": "microsoft",
                 "repo": "terminal",
-                "stars": 105576,
+                "stars": 105583,
                 "topics": [
                   "cmd",
                   "command-line",
@@ -769,11 +769,11 @@
                 "id": 51980455,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T23:19:52Z",
-                "open_issues": 345,
+                "last_commit": "2026-12-03T00:40:46Z",
+                "open_issues": 344,
                 "owner": "alacritty",
                 "repo": "alacritty",
-                "stars": 66427,
+                "stars": 66455,
                 "topics": [
                   "bsd",
                   "gpu",
@@ -805,7 +805,7 @@
                 "open_issues": 240,
                 "owner": "felixse",
                 "repo": "FluentTerminal",
-                "stars": 9600,
+                "stars": 9599,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:15:58.214Z"
@@ -873,7 +873,7 @@
                 "open_issues": 135,
                 "owner": "sedwards2009",
                 "repo": "extraterm",
-                "stars": 2839,
+                "stars": 2840,
                 "topics": [
                   "javascript",
                   "ssh-client",
@@ -902,7 +902,7 @@
                 "open_issues": 6,
                 "owner": "ryantsai",
                 "repo": "KKTerm",
-                "stars": 515,
+                "stars": 516,
                 "topics": [
                   "ai-tools",
                   "devops",
@@ -971,10 +971,10 @@
                 "language": "Rust",
                 "license": "GPL-3.0",
                 "last_commit": "2026-12-01T00:16:46Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "owu",
                 "repo": "wsl-dashboard",
-                "stars": 4193,
+                "stars": 4196,
                 "topics": [
                   "auto-start",
                   "dashboard",
@@ -1004,11 +1004,11 @@
                 "id": 407645904,
                 "language": "Dart",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T04:04:55Z",
+                "last_commit": "2026-12-03T04:05:12Z",
                 "open_issues": 3,
                 "owner": "bostrot",
                 "repo": "wslmanager",
-                "stars": 4080,
+                "stars": 4082,
                 "topics": [
                   "ai",
                   "developer-tools",
@@ -1163,7 +1163,7 @@
                 "open_issues": 33,
                 "owner": "nullpo-head",
                 "repo": "WSL-Hello-sudo",
-                "stars": 1317,
+                "stars": 1316,
                 "topics": [
                   "linux-pam",
                   "wsl"
@@ -1266,7 +1266,7 @@
                 "open_issues": 6,
                 "owner": "cpbotha",
                 "repo": "xdg-open-wsl",
-                "stars": 171,
+                "stars": 172,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:15:58.214Z"
@@ -1450,7 +1450,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-12-02T03:10:59Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "slidict",
                 "repo": "wip",
                 "stars": 41,
@@ -1696,7 +1696,7 @@
                 "id": 1161527482,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T16:48:52Z",
+                "last_commit": "2026-12-02T13:50:02Z",
                 "open_issues": 0,
                 "owner": "congmnguyen",
                 "repo": "claude-code-wsl2-setup",
@@ -1769,11 +1769,11 @@
                 "id": 164140756,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:25:34Z",
-                "open_issues": 440,
+                "last_commit": "2026-12-02T22:00:50Z",
+                "open_issues": 443,
                 "owner": "files-community",
                 "repo": "Files",
-                "stars": 46934,
+                "stars": 46955,
                 "topics": [
                   "alternatives",
                   "csharp",
@@ -2239,11 +2239,11 @@
             "id": 55626935,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-12-02T05:43:22Z",
+            "last_commit": "2026-12-03T08:03:59Z",
             "open_issues": 983,
             "owner": "microsoft",
             "repo": "WSL",
-            "stars": 34519,
+            "stars": 34528,
             "topics": []
           },
           "first_seen": "2026-08-28T20:15:58.214Z"
@@ -2342,7 +2342,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38056,
+            "stars": 38060,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2369,10 +2369,10 @@
             "language": "JavaScript",
             "license": "CC0-1.0",
             "last_commit": "2026-06-21T09:36:55Z",
-            "open_issues": 98,
+            "open_issues": 99,
             "owner": "viatsko",
             "repo": "awesome-vscode",
-            "stars": 29287,
+            "stars": 29291,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2402,10 +2402,10 @@
             "language": "Shell",
             "license": "CC0-1.0",
             "last_commit": "2026-11-26T08:00:32Z",
-            "open_issues": 14,
+            "open_issues": 13,
             "owner": "awesome-lists",
             "repo": "awesome-bash",
-            "stars": 10230,
+            "stars": 10231,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2430,7 +2430,7 @@
             "open_issues": 14,
             "owner": "janikvonrotz",
             "repo": "awesome-powershell",
-            "stars": 5425,
+            "stars": 5426,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2462,7 +2462,7 @@
             "open_issues": 33,
             "owner": "inputsh",
             "repo": "awesome-linux",
-            "stars": 5218,
+            "stars": 5220,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2491,7 +2491,7 @@
             "open_issues": 4,
             "owner": "sirredbeard",
             "repo": "awesome-unix",
-            "stars": 1791,
+            "stars": 1792,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2521,7 +2521,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:57:03.104Z",
+    "last_updated": "2026-12-03T10:25:13.178Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list dedicated to Windows Subsystem for Linux",
